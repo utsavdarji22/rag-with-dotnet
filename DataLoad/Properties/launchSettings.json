@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "DataLoad": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "FIREWORKS_API_KEY": "",
+        "OPENAI_EMBEDDING_MODEL": "",
+        "PDF_FILE_PATH": "",
+        "SQLSERVER_CONNECTION_STRING": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Chat": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "FIREWORKS_API_KEY": "",
+        "FIREWORKS_CHAT_MODEL": "",
+        "OPENAI_EMBEDDING_MODEL": "",
+        "SQLSERVER_CONNECTION_STRING": ""
+      }
+    }
+  }
+}

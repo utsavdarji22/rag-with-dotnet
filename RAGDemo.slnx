@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataLoad/DataLoad.csproj" />
+  <Project Path="Chat/Chat.csproj" />
+</Solution>
